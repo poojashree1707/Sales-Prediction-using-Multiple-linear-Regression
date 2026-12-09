@@ -74,16 +74,6 @@ Used Matplotlib to create a scatter plot comparing actual sales and predicted sa
 - Y-axis: Predicted Sales
 - Blue dots: Predicted values
 
-### Key Learnings
-
-- Understanding dataset structure and statistical information.
-- Working with Pandas DataFrames.
-- Splitting datasets into training and testing sets.
-- Implementing Multiple Linear Regression.
-- Generating predictions using a trained model.
-- Comparing actual and predicted values.
-- Visualizing regression results.
-
 ### Conclusion
 
 This project helped me understand the implementation of Multiple Linear Regression using Python and Scikit-learn. It provided practical experience in data exploration, model building, sales prediction, and visualization using the Superstore dataset.
